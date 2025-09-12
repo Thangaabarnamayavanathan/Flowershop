@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom Flower Shop</title>
+    <!-- Import Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@400;600&family=Poppins:wght@300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>Bloom Flower Shop</h1>
+        <p>Bringing the beauty of flowers to you!</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#flowers">Our Flowers</a>
+            <a href="#offers">Special Offers</a>
+            <a href="#order">Place Order</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Background -->
+    <section id="home" class="hero">
+        <h2>Welcome to Bloom</h2>
+        <p>Discover fresh and beautiful flowers for every occasion.</p>
+        <button class="shop-now">Shop Now</button>
+    </section>
+
+    <!-- Featured Flowers Section -->
+    <section id="flowers" class="flowers">
+        <h2>Our Flowers Collection</h2>
+        <div class="flower-container">
+            <!-- Flower Items -->
+            <div class="flower-item">
+                <img src="rose.jpeg" alt="Roses">
+                <h3>Roses</h3>
+                <p>Starting at ₹2,000</p>
+            </div>
+            <div class="flower-item">
+                <img src="lilly.jpeg" alt="Lilies">
+                <h3>Lilies</h3>
+                <p>Starting at ₹1,600</p>
+            </div>
+            <div class="flower-item">
+                <img src="tulip.jpeg" alt="Tulips">
+                <h3>Tulips</h3>
+                <p>Starting at ₹1,400</p>
+            </div>
+            <div class="flower-item">
+                <img src="orchid.webp" alt="Orchids">
+                <h3>Orchids</h3>
+                <p>Starting at ₹2,400</p>
+            </div>
+            <div class="flower-item">
+                <img src="sunflower.jpeg" alt="Sunflowers">
+                <h3>Sunflowers</h3>
+                <p>Starting at ₹1,200</p>
+            </div>
+            <div class="flower-item">
+                <img src="daisy.png" alt="Daisies">
+                <h3>Daisies</h3>
+                <p>Starting at ₹800</p>
+            </div>
+            <div class="flower-item">
+                <img src="carnation.jpeg" alt="Carnations">
+                <h3>Carnations</h3>
+                <p>Starting at ₹1,000</p>
+            </div>
+            <div class="flower-item">
+                <img src="peony.webp" alt="Peonies">
+                <h3>Peonies</h3>
+                <p>Starting at ₹2,200</p>
+            </div>
+            <div class="flower-item">
+                <img src="hyrangea.webp" alt="Hydrangeas">
+                <h3>Hydrangeas</h3>
+                <p>Starting at ₹1,800</p>
+            </div>
+            <div class="flower-item">
+                <img src="chrysanthemum.webp" alt="Gerberas">
+                <h3>Gerberas</h3>
+                <p>Starting at ₹1,500</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section id="offers" class="offers">
+        <h2>Special Offers</h2>
+        <div class="offer-container">
+            <div class="offer-item highlighted">
+                <h3>Lovers' Special</h3>
+                <p>10% off on romantic rose bouquets.</p>
+                <p><strong>Starting at ₹3,000</strong></p>
+            </div>
+            <div class="offer-item highlighted">
+                <h3>Wedding Bliss</h3>
+                <p>15% off on wedding packages.</p>
+                <p><strong>Packages start at ₹12,000</strong></p>
+            </div>
+            <div class="offer-item">
+                <h3>Birthday Bounty</h3>
+                <p>Free delivery on birthday bouquets!</p>
+                <p><strong>Starting at ₹2,500</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Placement Section -->
+    <section id="order" class="order">
+        <h2>Place Your Order</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="flower">Choose Flower:</label>
+            <select id="flower" name="flower" required>
+                <option value="roses">Roses - ₹2,000</option>
+                <option value="lilies">Lilies - ₹1,600</option>
+                <option value="tulips">Tulips - ₹1,400</option>
+                <option value="orchids">Orchids - ₹2,400</option>
+                <option value="sunflowers">Sunflowers - ₹1,200</option>
+                <option value="daisies">Daisies - ₹800</option>
+                <option value="carnations">Carnations - ₹1,000</option>
+                <option value="peonies">Peonies - ₹2,200</option>
+                <option value="hyrangeas">Hyrangeas - ₹1,800</option>
+                <option value="chrysanthemum">Chrysanthemum - ₹1,500</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" required>
+
+            <label for="address">Delivery Address:</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Bloom Flower Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
